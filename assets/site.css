@@ -20,10 +20,12 @@ button { cursor: pointer; }
 .hero { display: flex; flex-wrap: wrap-reverse; align-items: flex-end; justify-content: space-between; gap: 32px 72px; }
 .hero-text { flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 28px; }
 .home h1 { font-size: clamp(44px, 6.4vw, 84px); line-height: .98; font-weight: 700; letter-spacing: -.035em; }
-.fields { margin-top: -12px; font-size: 20px; line-height: 1.4; font-weight: 600; }
+.role { margin-top: -8px; font-size: clamp(21px, 2vw, 25px); line-height: 1.35; font-weight: 600; letter-spacing: -.01em; text-wrap: balance; }
+.fields { margin-top: -20px; font-size: 19px; line-height: 1.4; }
 .intro { font-size: clamp(23px, 2.4vw, 30px); line-height: 1.38; font-weight: 500; letter-spacing: -.01em; text-wrap: pretty; }
 .bio { font-size: 20px; line-height: 1.6; text-wrap: pretty; }
 .contact { display: flex; flex-wrap: wrap; gap: 10px 28px; }
+.archive-link { margin-top: -14px; font-weight: 600; }
 .portrait { flex: 0 1 300px; width: 300px; max-width: 62vw; height: auto; aspect-ratio: 1; object-fit: cover; object-position: 50% 30%; border-radius: 50%; }
 .lately { display: flex; flex-direction: column; gap: 20px; }
 .lately h2 { font-size: 26px; line-height: 1.2; font-weight: 700; letter-spacing: -.015em; }
@@ -39,6 +41,8 @@ button { cursor: pointer; }
 .years-box ul { flex: 2 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 14px; }
 .years-box li { display: flex; gap: 24px; align-items: baseline; font-size: clamp(20px, 1.9vw, 24px); line-height: 1.3; letter-spacing: -.01em; }
 .years-box li span { flex: 0 0 2.6em; font-weight: 700; font-variant-numeric: tabular-nums; }
+.to-archive { display: flex; flex-direction: column; align-items: flex-start; gap: 20px; }
+.to-archive p { font-size: 19px; line-height: 1.5; max-width: 30ch; }
 .button { display: inline-flex; align-items: center; min-height: 54px; padding: 0 26px; background: var(--ink); color: #fff; font-size: 19px; font-weight: 600; text-decoration: none; }
 .button:hover { background: var(--link); color: #fff; }
 
