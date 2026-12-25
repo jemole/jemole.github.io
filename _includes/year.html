@@ -1,0 +1,14 @@
+<section class="year" data-from="{{ include.from }}" data-to="{{ include.to }}" data-label="{{ include.label }}">
+<h2>{{ include.label }}</h2>
+<div class="year-body">
+<div class="year-head">
+<div>
+{% if include.title %}<p class="year-title">{{ include.title }}</p>{% endif %}
+<button class="toggle" type="button" aria-expanded="false" data-label="{{ include.label }}">See the entries</button>
+</div>
+{% assign shown = 0 %}<div class="covers">{% for e in site.data.entries %}{% if e.year >= include.from and e.year <= include.to and e.cover and shown < 2 %}{% assign shown = shown | plus: 1 %}<img src="{{ e.image }}" alt="{{ e.where | escape }}: {{ e.title | escape }}" loading="lazy" width="148" height="104">{% endif %}{% endfor %}</div>
+</div>
+<ul class="entries">
+{% for item in site.data.entries %}{% if item.year >= include.from and item.year <= include.to %}{% include entry.html e=item show_year=include.show_year %}{% endif %}{% endfor %}</ul>
+</div>
+</section>

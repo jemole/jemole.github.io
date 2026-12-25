@@ -1,0 +1,16 @@
+{% assign e = include.e %}{% case e.type %}{% when 'publication' %}{% assign kind = 'Publication' %}{% when 'talk' %}{% assign kind = 'Talk' %}{% when 'article' %}{% assign kind = 'Article or book' %}{% when 'press' %}{% assign kind = 'Press' %}{% when 'recognition' %}{% assign kind = 'Recognition' %}{% when 'project' %}{% assign kind = 'Project' %}{% else %}{% assign kind = e.type %}{% endcase %}<li class="entry{% if e.type == 'project' %} project{% endif %}" data-type="{{ e.type }}">
+<div class="row">
+<div class="what">
+<h3>{% if e.link %}<a href="{{ e.link }}">{{ e.title }}</a>{% else %}{{ e.title }}{% endif %}</h3>
+<p>{{ kind }}{% if e.where %}, {{ e.where }}{% endif %}{% if include.show_year %}, {{ e.year }}{% endif %}</p>
+{% if e.text %}<p class="text">{{ e.text }}</p>{% endif %}
+</div>
+{% if e.image %}<button class="thumb" type="button" aria-expanded="false" aria-label="Saved copy of {{ e.title | escape }}"><img src="{{ e.image }}" alt="" loading="lazy" width="112" height="78"></button>{% elsif e.authors %}<button class="more" type="button" aria-expanded="false">Details</button>{% endif %}
+</div>
+{% if e.image or e.authors %}<div class="panel">
+{% if e.authors %}<p class="authors">{{ e.authors }}</p>{% endif %}
+{% if e.links %}<p class="links">{% for l in e.links %}<a href="{{ l.url }}">{{ l.name }}</a> {% endfor %}</p>{% endif %}
+{% if e.image %}<button class="close" type="button">Close saved copy</button>
+<img src="{{ e.image }}" alt="Saved copy of {{ e.title | escape }}" loading="lazy">{% endif %}
+</div>{% endif %}
+</li>

@@ -1,0 +1,35 @@
+---
+layout: default
+title: Everything since 2004, Jesús Moreno León
+description: Publications, talks, press, awards and projects by Jesús Moreno León, year by year.
+path_url: /archive/
+---
+<main class="page archive">
+<header>
+<a class="strong" href="/">Jesús Moreno León</a>
+<h1>Everything since 2004</h1>
+</header>
+
+<form class="tools" id="tools" role="search">
+<div class="fields-row">
+<p class="field-q"><label for="q">Search by title, author or outlet</label><input id="q" name="q" type="search" autocomplete="off"></p>
+<p class="field-year"><label for="year">Year</label><select id="year" name="year"><option value="">Any year</option></select></p>
+</div>
+<div class="types">
+<button type="button" data-type="" aria-pressed="true">Everything</button>
+<button type="button" data-type="publication" aria-pressed="false">Publications</button>
+<button type="button" data-type="talk" aria-pressed="false">Talks and articles</button>
+<button type="button" data-type="press" aria-pressed="false">Press</button>
+<button type="button" data-type="recognition" aria-pressed="false">Awards and recognition</button>
+</div>
+</form>
+
+<div class="status"><p id="summary" aria-live="polite">Year by year</p><button id="clear" type="button" hidden>Clear filters</button></div>
+
+{% comment %} Years that have entries but no line in _data/years.yml still appear, without a title. {% endcomment %}
+{% assign done = '|' %}{% for e in site.data.entries %}{% assign key = '|' | append: e.year | append: '|' %}{% unless done contains key %}{% assign done = done | append: e.year | append: '|' %}{% assign known = false %}{% for y in site.data.years %}{% if e.year >= y.from and e.year <= y.to %}{% assign known = true %}{% endif %}{% endfor %}{% unless known %}{% assign none = nil %}{% include year.html label=e.year from=e.year to=e.year title=none show_year=none %}{% endunless %}{% endunless %}{% endfor %}
+{% for y in site.data.years %}{% assign range = nil %}{% if y.from != y.to %}{% assign range = true %}{% endif %}{% include year.html label=y.label from=y.from to=y.to title=y.title show_year=range %}
+{% endfor %}
+<p id="empty" hidden>Nothing matches. Try a shorter word or clear the filters.</p>
+</main>
+<script src="/assets/archive.js"></script>

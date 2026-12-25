@@ -1,0 +1,79 @@
+# One line per year: the title shown in the archive.
+# "home: true" also lists the year in "A few years to remember".
+
+- label: "2026"
+  from: 2026
+  to: 2026
+  title: "AI for the common good"
+  home: true
+
+- label: "2025"
+  from: 2025
+  to: 2025
+  title: "A new line of research on variability thinking"
+  home: true
+
+- label: "2024"
+  from: 2024
+  to: 2024
+  title: "A new chapter at the University of Seville and DiversoLab"
+
+- label: "2023"
+  from: 2023
+  to: 2023
+  title: "A boost for the 42 campuses in Spain"
+
+- label: "2022"
+  from: 2022
+  to: 2022
+  title: "Modelling in European schools"
+
+- label: "2021"
+  from: 2021
+  to: 2021
+  title: "The year of LearningML"
+  home: true
+
+- label: "2020"
+  from: 2020
+  to: 2020
+  title: "The turn towards AI literacy"
+
+- label: "2019"
+  from: 2019
+  to: 2019
+  title: "The eMadrid award for best PhD thesis"
+  home: true
+
+- label: "2018"
+  from: 2018
+  to: 2018
+  title: "The Ministry of Education’s School of Computational Thinking"
+  home: true
+
+- label: "2017"
+  from: 2017
+  to: 2017
+  title: "Record numbers for EU Code Week"
+
+- label: "2016"
+  from: 2016
+  to: 2016
+  title: "The most social year"
+
+- label: "2015"
+  from: 2015
+  to: 2015
+  title: "The year of Dr. Scratch"
+  home: true
+
+- label: "2014"
+  from: 2014
+  to: 2014
+  title: "The birth of Programamos and the KGBL3 research group"
+  home: true
+
+- label: "2004–2013"
+  from: 2004
+  to: 2013
+  title: "First steps as a teacher and researcher"

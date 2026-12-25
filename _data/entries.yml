@@ -1,0 +1,1071 @@
+# Everything on the site lives here. See README.md for how to add an entry.
+# Newest first. Within a year, entries appear in the order of this file.
+
+- year: 2026
+  type: project
+  featured: true
+  title: "AI for the common good"
+  where: "Programamos"
+  link: "https://programamos.es/en-2026-seguiremos-participando-en-el-ai-opportunity-fund-europe-de-google-org/"
+  text: "I lead this Programamos project, which gives people from vulnerable groups the AI knowledge and tools they need to improve their job prospects. It is funded by Google.org through the AI Opportunity Fund: Europe, for which the Centre for Public Impact selected Programamos."
+
+- year: 2026
+  type: publication
+  title: "An Instrument for Measuring Variability Thinking"
+  where: "Software and Systems Reuse, Product Lines, and Configuration (VARIABILITY 2026)"
+  link: "https://doi.org/10.1007/978-3-032-40763-4_17"
+  authors: "David Romero-Organvidez, Jesús Moreno-León, José A. Galindo, David Benavides"
+  links:
+    - name: "DOI"
+      url: "https://doi.org/10.1007/978-3-032-40763-4_17"
+    - name: "Scopus"
+      url: "https://www.scopus.com/pages/publications/105055190628"
+  lately: "Paper, 2026"
+
+- year: 2026
+  type: publication
+  title: "Integrating Variability Models and Ontologies for LLM-Based Multi-Agent Systems in Academic Domains"
+  where: "Learning Analytics Summer Institute Spain (LASI Spain 2026)"
+  link: "https://ceur-ws.org/Vol-4235/paper11.pdf"
+  authors: "Noelia Lopez-Duran, Jesús Moreno-León, Antonio Balderas"
+  links:
+    - name: "Open access article"
+      url: "https://ceur-ws.org/Vol-4235/paper11.pdf"
+    - name: "Scopus"
+      url: "https://www.scopus.com/pages/publications/105046993056"
+
+- year: 2026
+  type: publication
+  title: "Code Cloning and Procedural Abstraction in Scratch: A Large-Scale Study of Co-Existing Reuse Practices"
+  where: "arXiv preprint"
+  link: "https://arxiv.org/abs/2611.23284"
+  authors: "Ricardo Hidalgo-Aragon, Jesús Moreno-León, Alejandro Echaniz, David Roldán-Álvarez, Jesús M. González-Barahona, Gregorio Robles"
+  links:
+    - name: "arXiv"
+      url: "https://arxiv.org/abs/2611.23284"
+
+- year: 2026
+  type: talk
+  title: "Pensamiento computacional e inteligencia artificial"
+  where: "Congreso Nacional de Digitalización Educativa"
+  link: "https://www.youtube.com/watch?v=arsOY-hEQ70"
+
+- year: 2026
+  type: talk
+  title: "¿Cómo funcionan los asistentes de IA basados en LLMs?"
+  where: "La informática en la encrucijada"
+  link: "https://www.youtube.com/watch?v=jZFJ1GWqewM"
+
+- year: 2026
+  type: press
+  title: "Congreso Nacional de Digitalización Educativa"
+  where: "La aventura del saber, La 2, TVE"
+  link: "https://www.rtve.es/play/videos/la-aventura-del-saber/congreso-nacional-digitalizacion-educativa/17351175/"
+  image: "/img/archive/2026-aventura-del-saber.jpg"
+  cover: true
+  lately: "Television, La 2, 2026"
+
+- year: 2026
+  type: press
+  title: "AI Opportunity Fund: Europe. Entrevista en Conectados"
+  where: "Canal Sur Radio"
+  link: "https://soundcloud.com/user-547451759/entrevista-en-conectados-canal"
+  image: "/img/archive/2026-conectados.jpg"
+  cover: true
+  lately: "Radio, Canal Sur, 2026"
+
+- year: 2025
+  type: publication
+  title: "Towards Visualizing Educational Block-Based Scratch Code With the City Metaphor"
+  where: "IEEE Working Conference on Software Visualization (VISSOFT)"
+  link: "https://ieeexplore.ieee.org/abstract/document/11175659"
+  authors: "Gregorio Robles, Daniel Escobar-Morales, Sergio Montes-León, Jesús Moreno-León, Guillermo Pons-Castro, David Moreno-Lumbreras"
+  links:
+    - name: "DOI"
+      url: "https://ieeexplore.ieee.org/abstract/document/11175659"
+
+- year: 2025
+  type: publication
+  title: "Software Variability as a New Dimension of Computational Thinking: An Exploration"
+  where: "Proceedings of the 2025 29th ACM International Systems and Software Product Line Conference-Volume A"
+  link: "https://dl.acm.org/doi/full/10.1145/3744915.3748459"
+  authors: "Jesús Moreno-León, David Romero-Organvídez, Gregorio Robles, David Benavides"
+  links:
+    - name: "Open access article"
+      url: "https://dl.acm.org/doi/full/10.1145/3744915.3748459"
+
+- year: 2025
+  type: publication
+  title: "From Playmobil to Product Lines: towards a visual instrument for variability thinking measurement"
+  where: "Proceedings of the 29th ACM International Systems and Software Product Line Conference-Volume B"
+  link: "https://dl.acm.org/doi/full/10.1145/3748269.3749380"
+  authors: "David Romero-Organvidez, Jesús Moreno-León, Gregorio Robles, Ana E Chacón-Luna, David Benavides"
+  links:
+    - name: "Open access article"
+      url: "https://dl.acm.org/doi/full/10.1145/3748269.3749380"
+
+- year: 2025
+  type: publication
+  title: "Enhancing Computational Thinking Skills in Early Education: Exploring the Efficacy and Feasibility of Unplugged Methodologies"
+  where: "Thinking Skills and Creativity"
+  link: "https://www.sciencedirect.com/science/article/abs/pii/S1871187125001282"
+  authors: "Jesús Moreno-León, Marcos Román-González, Estefanía Martín-Barroso, María Zapata-Cáceres, Marcos Jiménez, Gregorio Robles"
+  links:
+    - name: "Open access article"
+      url: "https://www.sciencedirect.com/science/article/abs/pii/S1871187125001282"
+
+- year: 2025
+  type: publication
+  title: "Towards high-quality informatics K-12 education in Europe: key insights from the literature"
+  where: "Smart Learning Environments"
+  link: "https://link.springer.com/article/10.1186/s40561-025-00366-5"
+  authors: "Demetrios Sampson, Panagiotis Kampylis, Jesús Moreno-León, Stefania Bocconi"
+  links:
+    - name: "Open access article"
+      url: "https://link.springer.com/article/10.1186/s40561-025-00366-5"
+
+- year: 2025
+  type: talk
+  title: "IA responsable: estrategias para un uso seguro y crítico"
+  where: "III Jornada Crea Extremadura"
+  link: "https://www.youtube.com/watch?v=APbL1_tiZ3Y"
+
+- year: 2025
+  type: recognition
+  title: "Best Research Paper Award at ACM International Systems and Software Product Line Conference, A Coruña"
+
+- year: 2024
+  type: publication
+  title: "Computational Concepts and their Assessment in Preschool Students: An Empirical Study"
+  where: "Journal of Science Education and Technology"
+  link: "https://link.springer.com/article/10.1007/s10956-024-10142-8"
+  authors: "Marcos Jiménez, María Zapata-Cáceres, Marcos Román-González, Gregorio Robles, Jesús Moreno-León & Estefanía Martín-Barroso"
+  links:
+    - name: "DOI"
+      url: "https://link.springer.com/article/10.1007/s10956-024-10142-8"
+
+- year: 2023
+  type: talk
+  title: "ChatGPT y los grandes modelos de lenguaje"
+  where: "Curso sobre IA en educación Comunidad de Madrid"
+  link: "https://vimeo.com/803001051"
+
+- year: 2023
+  type: press
+  title: "Campus 42 Málaga, una oportunidad tecnológica para el empleo seguro"
+  where: "Málaga Hoy"
+  link: "https://www.malagahoy.es/malaga/Campus-42-Malaga-oportunidad-tecnologica-empleo_0_1806720648.html"
+  image: "/img/malagahoy.png"
+  cover: true
+
+- year: 2023
+  type: recognition
+  title: "Andalucía Telecomunications Solidarity Action Award (Programamos)"
+
+- year: 2023
+  type: recognition
+  title: "Serving on the EU Code Week advisory group, 2018-2023"
+
+- year: 2022
+  type: publication
+  title: "Toward a Theory (and Practice) of Multiple Computational Thinkings"
+  where: "Computational Thinking Education in K–12: Artificial Intelligence Literacy and Physical Computing"
+  link: "https://direct.mit.edu/books/oa-edited-volume/5312/chapter/3788886/Toward-a-Theory-and-Practice-of-Multiple"
+  authors: "Marcos Román-González, Jesús Moreno-León and Gregorio Robles"
+  links:
+    - name: "Open access chapter"
+      url: "https://direct.mit.edu/books/oa-edited-volume/5312/chapter/3788886/Toward-a-Theory-and-Practice-of-Multiple"
+
+- year: 2022
+  type: publication
+  title: "Modeling At School – On the Benefits and Skill Development of the Use of Modeling Diagrams at School"
+  where: "2022 IEEE Global Engineering Education Conference (EDUCON)"
+  link: "https://doi.org/10.1109/EDUCON52537.2022.9766646"
+  authors: "Jesús Moreno-León, Cristian Chushig and Gregorio Robles"
+  links:
+    - name: "DOI"
+      url: "https://doi.org/10.1109/EDUCON52537.2022.9766646"
+    - name: "Draft copy"
+      url: "https://www.researchgate.net/publication/360545210_Modeling_At_School_-_On_the_Benefits_and_Skill_Development_of_the_Use_of_Modeling_Diagrams_at_School"
+
+- year: 2022
+  type: article
+  title: "REA para el aprendizaje y la empleabilidad en inteligencia artificial"
+  where: "CEDEC, Ministerio de Educación y FP"
+  link: "https://cedec.intef.es/experiencia/rea-para-el-aprendizaje-y-la-empleabilidad-en-inteligencia-artificial/"
+
+- year: 2022
+  type: talk
+  title: "Entrevista para Happy Hour, Fostering AI at Schools"
+  link: "https://www.youtube.com/watch?v=ovywdLg6xhY"
+
+- year: 2022
+  type: article
+  title: "Educación humanista y revolución tecnológica"
+  where: "Capítulo del libro Por una educación humanista: Un desafío contemporáneo. Gregorio Robles y Jesús Moreno"
+  link: "https://narceaediciones.es/es/politica-educativa/1555-por-una-educacion-humanista-9788427729346.html"
+
+- year: 2022
+  type: press
+  title: "¿Enseñar a los alumnos de Infantil a \"programar\"? ¡Ya era hora!"
+  where: "Cuadernos de Pedagogía"
+  link: "https://www.cuadernosdepedagogia.com/Content/Documento.aspx?params=H4sIAAAAAAAEAMtMSbH1czUwMDAytDCxtDRXK0stKs7Mz7M1MjAyAgmq5eWnpIa4ONuW5qWkpmXmpaaAlGSmVbrkJ4dUFqTapiXmFKeqpSbl52ejmBQPMwEAvFDqyWMAAAA=WKE"
+  image: "/img/cuadernos_pedagogia.png"
+  cover: true
+
+- year: 2021
+  type: publication
+  title: "Evaluation of an Online Intervention to Teach Artificial Intelligence with LearningML to 10-16-Year-Old Students"
+  where: "SIGCSE '21: Proceedings of the 52nd ACM Technical Symposium on Computer Science Education"
+  link: "https://doi.org/10.1145/3408877.3432393"
+  authors: "Juan David Rodríguez-García, Jesús Moreno-León, Marcos Román-González and Gregorio Robles"
+  links:
+    - name: "BibTeX"
+      url: "/jml_bib.html#SIGCSE21IA"
+    - name: "DOI"
+      url: "https://doi.org/10.1145/3408877.3432393"
+    - name: "Draft copy"
+      url: "https://www.researchgate.net/publication/344744220_Evaluation_of_an_Online_Intervention_to_Teach_Artificial_Intelligence_With_LearningML_to_10-16-Year-Old_Students"
+
+- year: 2021
+  type: publication
+  title: "Coding to learn Mathematics in 5th grade: Implementation of the ScratchMaths project in Spain"
+  where: "RED. Revista de Educación a Distancia, 21(68)"
+  link: "https://dx.doi.org/10.6018/red.485441"
+  authors: "Jesús Moreno-León, Marcos Román-González, Ramón García and Gregorio Robles"
+  links:
+    - name: "DOI"
+      url: "https://dx.doi.org/10.6018/red.485441"
+    - name: "Draft copy"
+      url: "https://www.researchgate.net/publication/357118023_Coding_to_learn_Mathematics_in_5th_grade_Implementation_of_the_ScratchMaths_project_in_Spain"
+
+- year: 2021
+  type: publication
+  title: "Using Scratch to Improve Learning Programming in College Students: A Positive Experience from a Non-WEIRD Country"
+  where: "Electronics 2021, 10"
+  link: "https://www.mdpi.com/2079-9292/10/10/1180"
+  authors: "Jesennia Cardenas-Cobo, Amilkar Puris, Pavel Novoa-Hernandez, Agueda Parra-Jimenez, Jesús Moreno-León and David Benavides"
+  links:
+    - name: "DOI"
+      url: "https://www.mdpi.com/2079-9292/10/10/1180"
+
+- year: 2021
+  type: talk
+  title: "Iniciativas locales con impacto global"
+  where: "Foro Internacional sobre Innovación Educativa LAB Magallanes-Elcano, Sabrosa (Portugal)"
+  link: "https://youtu.be/vJi0YJpH3Sk?t=2301"
+
+- year: 2021
+  type: talk
+  title: "Inteligencia artificial para el bien común"
+  where: "Mesa redonda, INTEF"
+  link: "https://www.youtube.com/watch?v=s8Ur75_1oKM"
+
+- year: 2021
+  type: press
+  title: "Lab-ME potencia la innovación educativa de la mano de expertos de España y Portugal"
+  where: "El Economista"
+  link: "https://www.eleconomista.es/ecoaula/noticias/11325493/07/21/LabME-potencia-la-innovacion-educativa-de-la-mano-de-expertos-de-Espana-y-Portugal.html"
+  image: "/img/economista.png"
+  cover: true
+
+- year: 2021
+  type: press
+  title: "Llegan a la FP andaluza cursos de especialización en Inteligencia Artificial y Big Data"
+  where: "Canal Sur Radio"
+  link: "https://soundcloud.com/user-547451759/conectados-ia-fp"
+  image: "/img/conectados_2021.png"
+  cover: true
+
+- year: 2021
+  type: press
+  title: "La programación como materia pendiente en educación primaria: lista pero sin el apoyo y recursos necesarios"
+  where: "Xataka"
+  link: "https://www.xataka.com/especiales/programacion-como-materia-pendiente-educacion-primaria-lista-apoyo-recursos-necesarios"
+  image: "/img/xataka2.png"
+
+- year: 2021
+  type: recognition
+  title: "Winner: \"Internet pone la educación por las nubes\" award, Ministry of Education"
+
+- year: 2020
+  type: publication
+  title: "LearningML: A Tool to Foster Computational Thinking Skills Through Practical Artificial Intelligence Projects"
+  where: "Revista De Educación a Distancia"
+  link: "https://doi.org/10.6018/red.410121"
+  authors: "Juan David Rodríguez-García, Jesús Moreno-León, Marcos Román-González and Gregorio Robles"
+  links:
+    - name: "BibTeX"
+      url: "/jml_bib.html#RED20LearningML"
+    - name: "DOI"
+      url: "https://doi.org/10.6018/red.410121"
+    - name: "Draft copy"
+      url: "https://revistas.um.es/red/article/view/410121/281331"
+
+- year: 2020
+  type: publication
+  title: "Towards data-driven learning paths to develop computational thinking with Scratch"
+  where: "IEEE Transactions on Emerging Topics in Computing"
+  link: "http://dx.doi.org/10.1109/TETC.2017.2734818"
+  authors: "Jesús Moreno-León, Gregorio Robles, and Marcos Román-González"
+  links:
+    - name: "BibTeX"
+      url: "/jml_bib.html#7999170"
+    - name: "DOI"
+      url: "http://dx.doi.org/10.1109/TETC.2017.2734818"
+    - name: "Draft copy"
+      url: "https://www.researchgate.net/publication/318843847_Towards_Data-Driven_Learning_Paths_to_Develop_Computational_Thinking_with_Scratch"
+
+- year: 2020
+  type: talk
+  title: "The role of EdTech in education"
+  where: "IMPACT EdTech"
+  link: "https://www.youtube.com/watch?v=zPt_KVrWj4E"
+
+- year: 2020
+  type: press
+  title: "«Todas las personas han de aprender qué es la inteligencia artificial y cómo nos influye a diario para bien y para mal»"
+  where: "El Correo de Andalucía"
+  link: "https://elcorreoweb.es/sevilla/todas-las-personas-han-de-aprender-que-es-la-inteligencia-artificial-y-como-nos-influye-a-diario-para-bien-y-para-mal-DX6312849"
+  image: "/img/elcorreo.png"
+  cover: true
+
+- year: 2020
+  type: press
+  title: "'Hackea la cuarentena', un portal de cursos gratuitos de iniciación a la programación"
+  where: "Diario de Sevilla"
+  link: "https://www.diariodesevilla.es/sevilla/Hackea-cuarentena-cursos-gratuitos-Sevilla-iniciacion-programacion_0_1464453971.html"
+  image: "/img/diariosevillahackea.png"
+
+- year: 2020
+  type: press
+  title: "Cursos gratuitos de programación informática y sin salir de casa"
+  where: "El Correo de Andalucía"
+  link: "https://elcorreoweb.es/agenda/cursos-gratuitos-de-programacion-informatica-y-sin-salir-de-casa-YB6461100"
+  image: "/img/elcorreo2.png"
+
+- year: 2020
+  type: press
+  title: "La Sevilla que nos espera"
+  where: "Diario de Sevilla"
+  link: "https://www.diariodesevilla.es/sevilla/desescalada-en-Sevilla-soluciones-Expertos-salir-paralisis-tras-Covid-19_0_1464754106.html"
+  image: "/img/diariosevillaportada.jpg"
+
+- year: 2020
+  type: press
+  title: "Cómo surfear la segunda ola de la covid-19"
+  where: "El método, RTVE"
+  link: "https://www.rtve.es/alacarta/videos/el-metodo/como-surfear-segunda-ola-covid-19/5582311/"
+  image: "/img/elmetodo.jpeg"
+
+- year: 2020
+  type: press
+  title: "«El pensamiento computacional es el aliado perfecto para mejorar el aprendizaje»"
+  where: "Educación 3.0"
+  link: "/img/educacion30.jpg"
+  image: "/img/educacion30.jpg"
+  cover: true
+
+- year: 2020
+  type: press
+  title: "III Concurso nacional de programación informática para escolares de todos los niveles"
+  where: "Diario de Sevilla"
+  link: "https://www.diariodesevilla.es/vivirensevilla/III-Concurso-programacion-informatica-escolares-programamos-UNED-Universidad-Rey-Juan-Carlos_0_1522948010.html"
+  image: "/img/diariosevillaconcurso.png"
+
+- year: 2020
+  type: recognition
+  title: "Finalist: \"Internet pone la educación por las nubes\" award, Ministry of Education"
+
+- year: 2019
+  type: publication
+  title: "Not the same: a text network analysis on computational thinking definitions to study its relationship with computer programming"
+  where: "Revista Interuniversitaria De Investigación En Tecnología Educativa"
+  link: "https://doi.org/10.6018/riite.397151"
+  authors: "Jesús Moreno-León, Gregorio Robles, Marcos Román-González and Juan David Rodríguez-García"
+  links:
+    - name: "BibTeX"
+      url: "/jml_bib.html#Riite19Same"
+    - name: "DOI"
+      url: "https://doi.org/10.6018/riite.397151"
+    - name: "Draft copy"
+      url: "https://www.researchgate.net/publication/338188953_Not_the_same_a_text_network_analysis_on_computational_thinking_definitions_to_study_its_relationship_with_computer_programming"
+
+- year: 2019
+  type: publication
+  title: "Developing Computational Thinking at School with Machine Learning: An exploration"
+  where: "2019 International Symposium on Computers in Education (SIIE)"
+  link: "https://doi.org/10.1109/SIIE48397.2019.8970124"
+  authors: "Juan David Rodríguez-García, Jesús Moreno-León, Marcos Román-González and Gregorio Robles"
+  links:
+    - name: "BibTeX"
+      url: "/jml_bib.html#Siie19ML"
+    - name: "DOI"
+      url: "https://doi.org/10.1109/SIIE48397.2019.8970124"
+    - name: "Draft copy"
+      url: "https://www.researchgate.net/publication/337474585_Developing_Computational_Thinking_at_School_with_Machine_Learning_An_exploration"
+
+- year: 2019
+  type: publication
+  title: "Combining Assessment Tools for a Comprehensive Evaluation of Computational Thinking Interventions"
+  where: "Computational Thinking Education"
+  link: "https://link.springer.com/chapter/10.1007/978-981-13-6528-7_6"
+  authors: "Marcos Román-González, Jesús Moreno-León and Gregorio Robles"
+  links:
+    - name: "BibTeX"
+      url: "/jml_bib.html#CTEducationChapter"
+    - name: "Open access chapter"
+      url: "https://link.springer.com/chapter/10.1007/978-981-13-6528-7_6"
+
+- year: 2019
+  type: talk
+  title: "Pensamiento computacional e inteligencia artificial en la educación"
+  where: "Jornadas de asesoramiento TDE"
+  link: "https://es.slideshare.net/jmorenol/pensamiento-computacional-e-inteligencia-artificial-en-la-educacin"
+
+- year: 2019
+  type: talk
+  title: "Educación basada en la evidencia: entre la investigación y la práctica"
+  where: "II Congreso Scientix, Madrid"
+  link: "https://youtu.be/JUllKSoiaxc?t=2803"
+
+- year: 2019
+  type: talk
+  title: "Inteligencia artificial en el aula con Scratch 3.0 - Introducción"
+  link: "https://www.youtube.com/watch?v=iHzqWD5n8Ls"
+
+- year: 2019
+  type: press
+  title: "La Aventura del Saber: pensamiento computacional en Secundaria"
+  where: "La 2, TVE"
+  link: "http://www.rtve.es/alacarta/videos/la-aventura-del-saber/directo_cms_sin_mosca_aventura_computacional_secundaria_25_06_2019_155021/5297277/"
+  image: "/img/PCESO.png"
+  cover: true
+
+- year: 2019
+  type: press
+  title: "Ética y desarrollo software: el debate de si hace falta un juramento hipocrático para programadores"
+  where: "Xataka"
+  link: "https://www.xataka.com/legislacion-y-derechos/etica-desarrollo-software-debate-hace-falta-juramento-hipocratico-para-programadores"
+  image: "/img/xataka.png"
+  cover: true
+
+- year: 2019
+  type: press
+  title: "La Aventura del Saber: pensamiento computacional en Bachillerato"
+  where: "La 2, TVE"
+  link: "http://www.rtve.es/alacarta/videos/la-aventura-del-saber/aventura-del-saber-pensamiento-computacional-bachillerato/5273296/#"
+  image: "/img/PCBachillerato.png"
+
+- year: 2019
+  type: press
+  title: "La Aventura del Saber: pensamiento computacional en Primaria"
+  where: "La 2, TVE"
+  link: "http://www.rtve.es/alacarta/videos/la-aventura-del-saber/computacional/5289000/"
+  image: "/img/PCPrimaria.png"
+
+- year: 2019
+  type: press
+  title: "La Muela exprime las potencialidades de la robótica y programación en el aula"
+  where: "El Periódico de Aragón"
+  link: "https://www.elperiodicodearagon.com/noticias/la-cronica-de-valdejalon/muela-exprime-potencialidades-robotica-programacion-aula_1364397.html"
+  image: "/img/Periodico_aragon.png"
+
+- year: 2019
+  type: recognition
+  title: "eMadrid best PhD thesis award"
+
+- year: 2018
+  type: publication
+  title: "Can computational talent be detected? Predictive validity of the Computational Thinking Test"
+  where: "International Journal of Child-Computer Interaction"
+  link: "https://doi.org/10.1016/j.ijcci.2018.06.004"
+  authors: "Marcos Román-González, Juan-Carlos Párez González, Jesús Moreno-León and Gregorio Robles"
+  links:
+    - name: "BibTeX"
+      url: "/jml_bib.html#ROMANGONZALEZ201847"
+    - name: "DOI"
+      url: "https://doi.org/10.1016/j.ijcci.2018.06.004"
+
+- year: 2018
+  type: publication
+  title: "On computational thinking as a universal skill: A review of the latest research on this ability"
+  where: "IEEE Global Engineering Education Conference (EDUCON)"
+  link: "https://doi.org/10.1109/EDUCON.2018.8363437"
+  authors: "Jesús Moreno-León, Marcos Román-González and Gregorio Robles"
+  links:
+    - name: "BibTeX"
+      url: "/jml_bib.html#Educon18Universal"
+    - name: "DOI"
+      url: "https://doi.org/10.1109/EDUCON.2018.8363437"
+    - name: "Draft copy"
+      url: "https://www.researchgate.net/publication/325352993_On_computational_thinking_as_a_universal_skill_A_review_of_the_latest_research_on_this_ability"
+
+- year: 2018
+  type: publication
+  title: "Extending the nomological network of computational thinking with non-cognitive factors"
+  where: "Computers in Human Behavior"
+  link: "https://doi.org/10.1016/j.chb.2017.09.030"
+  authors: "Marcos Román-González, Juan-Carlos Párez-González, Jesús Moreno-León, and Gregorio Robles"
+  links:
+    - name: "BibTeX"
+      url: "/jml_bib.html#ROMANGONZALEZ2018441"
+    - name: "DOI"
+      url: "https://doi.org/10.1016/j.chb.2017.09.030"
+
+- year: 2018
+  type: talk
+  title: "Presentación de \"La escuela de pensamiento computacional\""
+  where: "SIMO, Madrid"
+  link: "http://media.educalab.es/JCswLCdgMywoeX97d3Z8fGwXeXd7CHZ9dXN0e39idg~~.mp4"
+
+- year: 2018
+  type: talk
+  title: "Niños y pantallas: responsabilidad y desafío"
+  where: "Institut français, Madrid"
+  link: "https://www.youtube.com/watch?v=mOi0s0sn_ks"
+
+- year: 2018
+  type: talk
+  title: "Organiza un evento para CodeWeek, la Semana Europea de la Programación"
+  where: "Madrid"
+  link: "https://www.youtube.com/watch?v=V1FqkSG7r-Q"
+
+- year: 2018
+  type: talk
+  title: "El impacto de la inteligencia artificial y la robótica en el futuro de la administración pública"
+  where: "National Congress on Innovation for Public Services. Madrid"
+  link: "https://www.youtube.com/watch?v=hAYRYgkzUcs&feature=youtu.be&t=13m11s"
+
+- year: 2018
+  type: press
+  title: "Curso de verano sobre pensamiento computacional del Ministerio de Educación"
+  where: "IBE TV"
+  link: "http://media.educalab.es/JCswLCdgMywoeX97d3Z8fGwXeHt7CHZ9dXN0e3xmfQ~~.mp4"
+  image: "/img/IBE_curso_verano18.png"
+
+- year: 2018
+  type: press
+  title: "Presentación de la Escuela de pensamiento computacional, SIMO"
+  where: "IBE TV"
+  link: "http://media.educalab.es/JCswLCdgMywoeX97d3Z8fGwXeXd7CHZ9dXN0e39idg~~.mp4"
+  image: "/img/IBE_simo18.png"
+
+- year: 2018
+  type: press
+  title: "España lleva la programación a las aulas"
+  where: "Cinco Días"
+  link: "https://cincodias.elpais.com/cincodias/2018/11/12/companias/1542044631_617889.html"
+  image: "/img/cincodias.png"
+
+- year: 2018
+  type: press
+  title: "Jesús Moreno León: «Mejor que aprender a programar es programar para aprender»"
+  where: "Nobbot"
+  link: "https://www.nobbot.com/destacados/jesus-moreno-leon-programar/#.XBzYuh0g2Eg.twitter"
+  image: "/img/nobbot.png"
+  cover: true
+
+- year: 2018
+  type: press
+  title: "La Aventura del Saber: las acciones del INTEF sobre pensamiento computacional"
+  where: "La 2, TVE"
+  link: "https://vimeo.com/264252620"
+  image: "/img/archive/2018-aventura-del-saber.jpg"
+  cover: true
+
+- year: 2018
+  type: press
+  title: "Cero en conducta"
+  where: "M21 Radio"
+  link: "https://soundcloud.com/user-547451759/cero-en-conducta-17102018"
+  image: "/img/archive/2018-m21-radio.jpg"
+
+- year: 2018
+  type: recognition
+  title: "INGENIO best associative project award (Programamos)"
+
+- year: 2018
+  type: recognition
+  title: "Served on the CSTA (Computer Science Teachers Association) International Committee, 2017-2018"
+
+- year: 2017
+  type: publication
+  title: "On the automatic assessment of computational thinking skills: A comparison with human experts"
+  where: "Proceedings of the 2017 CHI Conference Extended Abstracts on Human Factors in Computing Systems"
+  link: "http://dx.doi.org/10.1145/3027063.3053216"
+  authors: "Jesús Moreno-León, Marcos Román-González, Casper Harteveld, and Gregorio Robles"
+  links:
+    - name: "BibTeX"
+      url: "/jml_bib.html#Moreno2017CHI"
+    - name: "DOI"
+      url: "http://dx.doi.org/10.1145/3027063.3053216"
+    - name: "Draft copy"
+      url: "https://www.researchgate.net/publication/316613934_On_the_Automatic_Assessment_of_Computational_Thinking_Skills_A_Comparison_with_Human_Experts"
+
+- year: 2017
+  type: publication
+  title: "Complementary tools for computational thinking assessment"
+  where: "CTE 2017: International Conference on Computational Thinking Education 2017"
+  link: "https://www.researchgate.net/publication/318469859_Complementary_Tools_for_Computational_Thinking_Assessment"
+  authors: "Marcos Román-González, Jesús Moreno-León, and Gregorio Robles"
+  links:
+    - name: "BibTeX"
+      url: "/jml_bib.html#cte2017"
+    - name: "Draft copy"
+      url: "https://www.researchgate.net/publication/318469859_Complementary_Tools_for_Computational_Thinking_Assessment"
+
+- year: 2017
+  type: publication
+  title: "A dataset of Scratch programs: scraped, shaped and scored"
+  where: "Proceedings of the 14th International Conference on Mining Software Repositories"
+  link: "https://www.researchgate.net/publication/318123405_A_Dataset_of_Scratch_Programs_Scraped_Shaped_and_Scored"
+  authors: "Efthimia Aivaloglou, Felienne Hermans, Jesús Moreno-León, and Gregorio Robles"
+  links:
+    - name: "BibTeX"
+      url: "/jml_bib.html#aivaloglou2017dataset"
+    - name: "Draft copy"
+      url: "https://www.researchgate.net/publication/318123405_A_Dataset_of_Scratch_Programs_Scraped_Shaped_and_Scored"
+
+- year: 2017
+  type: publication
+  title: "Development of Computational Thinking Skills through Unplugged Activities in Primary School"
+  where: "Proceedings of the 12th Workshop on Primary and Secondary Computing Education"
+  link: "https://doi.org/10.1145/3137065.3137069"
+  authors: "Christian P. Brackmann, Marcos Román-González, Gregorio Robles, Jesús Moreno-León, Ana Casali and Dante Barone"
+  links:
+    - name: "BibTeX"
+      url: "/jml_bib.html#Brackmann:2017:DCT:3137065.3137069"
+    - name: "DOI"
+      url: "https://doi.org/10.1145/3137065.3137069"
+    - name: "Draft copy"
+      url: "https://www.researchgate.net/publication/320884563_Development_of_Computational_Thinking_Skills_through_Unplugged_Activities_in_Primary_School"
+
+- year: 2017
+  type: publication
+  title: "Software clones in Scratch projects: On the presence of copy-and-paste in computational thinking learning"
+  where: "Software Clones (IWSC), 2017 IEEE 11th International Workshop on"
+  link: "https://www.researchgate.net/publication/315469267_Software_clones_in_scratch_projects_on_the_presence_of_copy-and-paste_in_computational_thinking_learning"
+  authors: "Gregorio Robles, Jesús Moreno-León, Efthimia Aivaloglou, and Felienne Hermans"
+  links:
+    - name: "BibTeX"
+      url: "/jml_bib.html#robles2017software"
+    - name: "Draft copy"
+      url: "https://www.researchgate.net/publication/315469267_Software_clones_in_scratch_projects_on_the_presence_of_copy-and-paste_in_computational_thinking_learning"
+
+- year: 2017
+  type: article
+  title: "Assessing Scratch"
+  where: "Hello World Magazine. Issue 3"
+  link: "/img/helloworld03_Scratch.png"
+
+- year: 2017
+  type: talk
+  title: "La importancia de la programación para la vida en el siglo XXI"
+  where: "Entrevista a Chema Alonso. EU Code Week at INTEF, Madrid"
+  link: "https://www.youtube.com/watch?v=5Ii6yIMxpxg"
+
+- year: 2017
+  type: article
+  title: "Entrevista para el portal Educar, Argentina"
+  link: "https://www.educ.ar/recursos/131977/entrevista-a-jesus-moreno"
+
+- year: 2017
+  type: talk
+  title: "El repositorio de proyectos Scratch: nuevas oportunidades de investigación y su impacto en la educación"
+  where: "eMadrid Seminar on Computational Thinking"
+  link: "https://tv.urjc.es/iframe/58988801d68b14ae6a8b4568"
+
+- year: 2017
+  type: press
+  title: "Entrevista en Conectados"
+  where: "Canal Sur Radio"
+  link: "https://soundcloud.com/user-604185959/entrevista-en-conectados-canal-sur-radio"
+  image: "/img/archive/2017-conectados.jpg"
+  cover: true
+
+- year: 2017
+  type: press
+  title: "Robótica medicinal"
+  where: "Diario de Sevilla"
+  link: "http://www.diariodesevilla.es/vivirensevilla/Robotica-BmedicinalB_0_1105089950.html"
+  image: "/img/diariosevillahospital.png"
+  cover: true
+
+- year: 2017
+  type: recognition
+  title: "Spain representative at CEPIS (Council of European Professional Informatics Societies) Computing in Schools network, 2015-2017"
+
+- year: 2016
+  type: publication
+  title: "Examining the relationship between socialization and improved software development skills in the Scratch code learning environment"
+  where: "J. UCS"
+  link: "https://www.researchgate.net/publication/312582878_Examining_the_Relationship_between_Socialization_and_Improved_Software_Development_Skills_in_the_Scratch_Code_Learning_Environment"
+  authors: "Jesús Moreno-León, Gregorio Robles, and Marcos Román-González"
+  links:
+    - name: "BibTeX"
+      url: "/jml_bib.html#moreno2016examining"
+    - name: "Draft copy"
+      url: "https://www.researchgate.net/publication/312582878_Examining_the_Relationship_between_Socialization_and_Improved_Software_Development_Skills_in_the_Scratch_Code_Learning_Environment"
+
+- year: 2016
+  type: publication
+  title: "Code to learn: Where does it belong in the k-12 curriculum?"
+  where: "Journal of Information Technology Education: Research"
+  link: "http://www.jite.org/documents/Vol15/JITEv15ResearchP283-303Moreno2233.pdf"
+  authors: "Jesús Moreno-León, Gregorio Robles, and Marcos Román-González"
+  links:
+    - name: "BibTeX"
+      url: "/jml_bib.html#moreno2016code2"
+    - name: "Draft copy"
+      url: "http://www.jite.org/documents/Vol15/JITEv15ResearchP283-303Moreno2233.pdf"
+
+- year: 2016
+  type: publication
+  title: "Does computational thinking correlate with personality?: the non-cognitive side of computational thinking"
+  where: "Proceedings of the Fourth International Conference on Technological Ecosystems for Enhancing Multiculturality"
+  link: "https://www.researchgate.net/publication/311507849_Does_computational_thinking_correlate_with_personality_the_non-cognitive_side_of_computational_thinking"
+  authors: "Marcos Román-González, Juan-Carlos Pérez-González, Jesús Moreno-León, and Gregorio Robles"
+  links:
+    - name: "BibTeX"
+      url: "/jml_bib.html#roman2016does"
+    - name: "Draft copy"
+      url: "https://www.researchgate.net/publication/311507849_Does_computational_thinking_correlate_with_personality_the_non-cognitive_side_of_computational_thinking"
+
+- year: 2016
+  type: publication
+  title: "Code to learn with Scratch? A systematic literature review"
+  where: "Global Engineering Education Conference (EDUCON), 2016 IEEE"
+  link: "https://www.researchgate.net/publication/302909013_Code_to_learn_with_Scratch_A_systematic_literature_review"
+  authors: "Jesús Moreno-León and Gregorio Robles"
+  links:
+    - name: "BibTeX"
+      url: "/jml_bib.html#moreno2016code"
+    - name: "Draft copy"
+      url: "https://www.researchgate.net/publication/302909013_Code_to_learn_with_Scratch_A_systematic_literature_review"
+
+- year: 2016
+  type: publication
+  title: "Comparing computational thinking development assessment scores with software complexity metrics"
+  where: "2016 IEEE Global Engineering Education Conference (EDUCON)"
+  link: "http://dx.doi.org/10.1109/EDUCON.2016.7474681"
+  authors: "Jesús Moreno-León, Gregorio Robles, and Marcos Román-González"
+  links:
+    - name: "BibTeX"
+      url: "/jml_bib.html#7474681"
+    - name: "DOI"
+      url: "http://dx.doi.org/10.1109/EDUCON.2016.7474681"
+    - name: "Draft copy"
+      url: "https://www.researchgate.net/publication/296148316_Comparing_Computational_Thinking_Development_Assessment_Scores_with_Software_Complexity_Metrics"
+
+- year: 2016
+  type: publication
+  title: "How social are Scratch learners? A comprehensive analysis of the Scratch platform for social interactions"
+  where: "FLOSS Education and Computational Thinking Workshop. 12th International Conference on Open Source Systems"
+  link: "https://www.researchgate.net/publication/303748505_How_social_are_Scratch_learners_A_comprehensive_analysis_of_the_Scratch_platform_for_social_interactions"
+  authors: "Jesús Moreno-León, Gregorio Robles, and Marcos Román-González"
+  links:
+    - name: "BibTeX"
+      url: "/jml_bib.html#oss2016"
+    - name: "Draft copy"
+      url: "https://www.researchgate.net/publication/303748505_How_social_are_Scratch_learners_A_comprehensive_analysis_of_the_Scratch_platform_for_social_interactions"
+
+- year: 2016
+  type: talk
+  title: "Why are digital skills important?"
+  where: "eSkills for Jobs"
+  link: "https://www.youtube.com/watch?v=z5nV2S5Yro4"
+
+- year: 2016
+  type: talk
+  title: "Computational thinking across the curriculum"
+  where: "eSkills course webinar. European Schoolnet Academy"
+  link: "https://www.youtube.com/watch?v=Wx97H6nxhiA"
+
+- year: 2016
+  type: press
+  title: "Google premia a una asociación sevillana por difundir la programación informática"
+  where: "EuropaPress"
+  link: "http://www.europapress.es/andalucia/sevilla-00357/noticia-google-premia-asociacion-sevillana-difundir-programacion-informatica-20160420171129.html"
+  image: "/img/europapress.png"
+  cover: true
+
+- year: 2016
+  type: press
+  title: "Talleres de Programamos en el Hospital Universitario Virgen del Rocío"
+  where: "TVE"
+  link: "https://www.youtube.com/watch?v=8LM2lRJ3dko"
+  image: "/img/archive/2016-tve-hospital.jpg"
+  cover: true
+
+- year: 2016
+  type: recognition
+  title: "Google RISE Award 2016: recoDery, healing with coDe"
+
+- year: 2016
+  type: recognition
+  title: "Best paper award at IEEE Global Engineering Education Conference 2016, Abu Dhabi"
+
+- year: 2016
+  type: recognition
+  title: "EU Code Week national ambassador (European Commission), 2014-2016"
+
+- year: 2015
+  type: publication
+  title: "Dr. Scratch: Automatic analysis of Scratch projects to assess and foster computational thinking"
+  where: "RED. Revista de Educación a Distancia"
+  link: "https://www.researchgate.net/publication/281714025_Dr_Scratch_Automatic_Analysis_of_Scratch_Projects_to_Assess_and_Foster_Computational_Thinking"
+  authors: "Jesús Moreno-León, Gregorio Robles, and Marcos Román-González"
+  links:
+    - name: "BibTeX"
+      url: "/jml_bib.html#moreno2015drscratch"
+    - name: "Draft copy"
+      url: "https://www.researchgate.net/publication/281714025_Dr_Scratch_Automatic_Analysis_of_Scratch_Projects_to_Assess_and_Foster_Computational_Thinking"
+
+- year: 2015
+  type: publication
+  title: "Dr. Scratch: A web tool to automatically evaluate Scratch projects"
+  where: "Proceedings of the workshop in primary and secondary computing education"
+  link: "https://www.researchgate.net/publication/284181364_Dr_Scratch_a_Web_Tool_to_Automatically_Evaluate_Scratch_Projects"
+  authors: "Jesús Moreno-León and Gregorio Robles"
+  links:
+    - name: "BibTeX"
+      url: "/jml_bib.html#moreno2015dr"
+    - name: "Draft copy"
+      url: "https://www.researchgate.net/publication/284181364_Dr_Scratch_a_Web_Tool_to_Automatically_Evaluate_Scratch_Projects"
+
+- year: 2015
+  type: publication
+  title: "Developing mathematical thinking with Scratch: An experiment with 6th grade students"
+  where: "Design for Teaching and Learning in a Networked World"
+  link: "https://www.researchgate.net/publication/282861505_Developing_Mathematical_Thinking_with_Scratch_An_Experiment_with_6th_Grade_Students"
+  authors: "Luis Alberto Calao, Jesús Moreno-León, Heidy Ester Correa, and Gregorio Robles"
+  links:
+    - name: "BibTeX"
+      url: "/jml_bib.html#calao2015developing"
+    - name: "Draft copy"
+      url: "https://www.researchgate.net/publication/282861505_Developing_Mathematical_Thinking_with_Scratch_An_Experiment_with_6th_Grade_Students"
+
+- year: 2015
+  type: publication
+  title: "Computer programming as an educational tool in the English classroom: A preliminary study"
+  where: "Global Engineering Education Conference (EDUCON), 2015 IEEE"
+  link: "https://www.researchgate.net/publication/283118749_Computer_programming_as_an_educational_tool_in_the_English_classroom_a_preliminary_study"
+  authors: "Jesús Moreno-León and Gregorio Robles"
+  links:
+    - name: "BibTeX"
+      url: "/jml_bib.html#moreno2015computer"
+    - name: "Draft copy"
+      url: "https://www.researchgate.net/publication/283118749_Computer_programming_as_an_educational_tool_in_the_English_classroom_a_preliminary_study"
+
+- year: 2015
+  type: publication
+  title: "The Europe code week (CodeEU) initiative: Shaping the skills of future engineers"
+  where: "2015 IEEE Global Engineering Education Conference (EDUCON)"
+  link: "https://www.researchgate.net/publication/283118856_The_Europe_Code_Week_CodeEU_initiative_Shaping_the_skills_of_future_engineers"
+  authors: "Jesús Moreno-León and Gregorio Robles"
+  links:
+    - name: "BibTeX"
+      url: "/jml_bib.html#moreno2015europe"
+    - name: "Draft copy"
+      url: "https://www.researchgate.net/publication/283118856_The_Europe_Code_Week_CodeEU_initiative_Shaping_the_skills_of_future_engineers"
+
+- year: 2015
+  type: talk
+  title: "Curso de verano sobre pensamiento computacional (MECD-UIMP)"
+  where: "Entrevista para IBE TV"
+  link: "http://media.educalab.es/JCswLCdgMywoeX97d3Z8fGwXeXd7CHZ9dXN0e39kfQ~~.mp4"
+
+- year: 2015
+  type: article
+  title: "Participación de ATI en la red de especial interés “Computing at Schools”"
+  where: "Revista Novática. Especial 40º aniversario: \"Año 2025: El futuro de la Informática\". p 7"
+  link: "http://www.ati.es/novatica/2015/234/Nv234-ActInternacionalATI.pdf#page=7"
+
+- year: 2015
+  type: talk
+  title: "La programación informática y el desarrollo del pensamiento computacional en la educación"
+  where: "VII Jornadas iTIC, Comunidad de Madrid"
+  link: "http://mediateca.educa.madrid.org/reproducir.php?id_video=oeu7u5detlblqblp"
+
+- year: 2015
+  type: article
+  title: "Innovación Ciudadana: Inteligencia colectiva para el empoderamiento glocal"
+  where: "Capítulo \"Innovación para el empoderamiento ciudadano: Programamos\""
+  link: "https://impact.empodera.org/wp-content/uploads/2016/07/Book-Citizen-innovation-collective-intelligence-for-glocal-empowerment-Empodera-Cibervoluntarios-2015.pdf#page=109"
+
+- year: 2015
+  type: talk
+  title: "Dr. Scratch: análisis de proyectos Scratch para medir el desarrollo del pensamiento computacional"
+  where: "eMadrid Seminar on Computational Thinking"
+  link: "https://vimeo.com/129653755"
+
+- year: 2015
+  type: article
+  title: "Creative Computing, Spanish translation"
+  where: "Karen Brennan, Christan Balch, Michelle Chung. Harvard Graduate School of Education"
+  link: "http://bit.ly/1x45JkZ"
+
+- year: 2015
+  type: press
+  title: "Google premia a la URJC por un proyecto de programación para niños"
+  where: "La Vanguardia"
+  link: "http://www.lavanguardia.com/local/madrid/20150203/54426803202/google-premia-a-la-urjc-por-un-proyecto-de-programacion-para-ninos.html"
+  image: "/img/vanguardia.png"
+  cover: true
+
+- year: 2015
+  type: press
+  title: "Dr. Scratch: aprendiendo a programar desde los tres años de edad"
+  where: "Público"
+  link: "http://blogs.publico.es/eureka/2015/05/10/dr-scratch-aprendiendo-a-programar-desde-los-tres-anos/"
+  image: "/img/publico.png"
+  cover: true
+
+- year: 2015
+  type: recognition
+  title: "Google RISE Award 2015: Dr. Scratch"
+
+- year: 2014
+  type: publication
+  title: "Automatic detection of bad programming habits in Scratch: A preliminary study"
+  where: "2014 IEEE Frontiers in Education Conference (FIE) Proceedings"
+  link: "http://dx.doi.org/10.1109/FIE.2014.7044055"
+  authors: "Jesús Moreno and Gregorio Robles"
+  links:
+    - name: "BibTeX"
+      url: "/jml_bib.html#7044055"
+    - name: "DOI"
+      url: "http://dx.doi.org/10.1109/FIE.2014.7044055"
+    - name: "Draft copy"
+      url: "https://www.researchgate.net/publication/283118935_Automatic_Detection_of_Bad_Programming_Habits_in_Scratch_A_Preliminary_Study"
+
+- year: 2014
+  type: talk
+  title: "La programación informática como herramienta educativa"
+  where: "Openclass UNIR"
+  link: "http://tv.unir.net/videos/6423/296/Programacion-informatica-como-herramienta-educat"
+
+- year: 2014
+  type: talk
+  title: "El proyecto programamos: educando para el futuro"
+  where: "II National Congress of Computer Science Teachers (Spain)"
+  link: "https://www.youtube.com/watch?v=5sKUUHTdcRc&feature=youtu.be&t=1h4m44s"
+
+- year: 2014
+  type: press
+  title: "«No meter la programación informática en los colegios es falta de visión, no de dinero»"
+  where: "El Mundo"
+  link: "/img/elmundo2.jpeg"
+  image: "/img/elmundo2.jpeg"
+  cover: true
+
+- year: 2014
+  type: press
+  title: "Lengua, Matemáticas, Historia… y Programación Informática"
+  where: "El Confidencial"
+  link: "http://www.elconfidencial.com/tecnologia/2014-09-05/lengua-matematicas-historia-y-programacion-informatica_185869/"
+  image: "/img/confidencial2.png"
+
+- year: 2014
+  type: press
+  title: "Programar para aprender"
+  where: "El País"
+  link: "http://ccaa.elpais.com/ccaa/2014/03/11/madrid/1394558702_657940.html"
+  image: "/img/elpais.png"
+
+- year: 2014
+  type: press
+  title: "Las niñas no quieren ser programadoras"
+  where: "El Confidencial"
+  link: "http://www.elconfidencial.com/tecnologia/2014-09-25/las-ninas-no-quieren-ser-programadoras_211349/"
+  image: "/img/confidencial1.png"
+
+- year: 2014
+  type: press
+  title: "Entrevista de IneveryCrea a Jesús Moreno (Programamos)"
+  where: "IneveryCrea"
+  link: "https://vimeo.com/103689625"
+  image: "/img/archive/2014-ineverycrea.jpg"
+  cover: true
+
+- year: 2014
+  type: press
+  title: "EU CodeWeek y Programamos en TVE"
+  where: "TVE"
+  link: "https://vimeo.com/109248284"
+  image: "/img/archive/2014-tve-code-week.jpg"
+
+- year: 2014
+  type: press
+  title: "Scratch Day, programación para todos"
+  where: "En Red"
+  link: "https://vimeo.com/103665713"
+  image: "/img/archive/2014-en-red.jpg"
+
+- year: 2014
+  type: press
+  title: "Niños programadores: para qué sirve la enseñanza de programación en las escuelas"
+  where: "eldiario.es"
+  link: "http://www.eldiario.es/turing/Ninos-programadores-ensenanza-programacion-escuelas_0_293970921.html"
+  image: "/img/eldiario.png"
+
+- year: 2013
+  type: article
+  title: "Pentesting con Foca"
+  where: "Chema Alonso. 0xWord. (Collaborator)"
+  link: "http://0xword.com/es/libros/59-pentesting-con-foca.html"
+
+- year: 2013
+  type: press
+  title: "Programadores desde el pupitre"
+  where: "Diario de Sevilla"
+  link: "https://www.diariodesevilla.es/vivirensevilla/Salir-aprender-Programadores-pupitre_0_752624851.html"
+  image: "/img/Programadores_Pupitre_mini.jpeg"
+
+- year: 2013
+  type: press
+  title: "Programamos en Ideas al Sur"
+  where: "Ideas al sur"
+  link: "https://vimeo.com/80008630"
+  image: "/img/archive/2013-ideas-al-sur.jpg"
+
+- year: 2013
+  type: press
+  title: "Alumnos de primaria diseñan sus propios videojuegos para mejorar en el resto de asignaturas"
+  where: "Historias de luz"
+  link: "https://www.youtube.com/watch?v=HPTyFcdeRhw"
+  image: "/img/archive/2013-historias-de-luz.jpg"
+  cover: true
+
+- year: 2012
+  type: recognition
+  title: "Spain national trainer and Member of the jury at EuroSkills 2012 (Spa-Francorchamps, Belgium) - ICT Specialists"
+
+- year: 2012
+  type: recognition
+  title: "Innovation projects for education 2012: Implementation of an IaaS solution with OpenStack for the deployment of services in the cloud"
+
+- year: 2011
+  type: press
+  title: "WorldSkills London 2011: el equipo español"
+  where: "WorldSkills Spain"
+  link: "https://www.youtube.com/watch?v=WQNJ8rWFs7M"
+  image: "/img/archive/2011-worldskills.jpg"
+  cover: true
+
+- year: 2011
+  type: recognition
+  title: "Spain national trainer and Member of the jury at WorldSkills 2011 (London, United Kingdom) - IT Network Systems Administration"
+
+- year: 2010
+  type: article
+  title: "An e-learning Role Playing Game: Trials using LMS (Moodle) and Micro-Blogging (Twitter)"
+  where: "G. Robles, J. González Barahona, J. Moreno. I Jornadas en Innovación y TIC Educativas"
+  link: "http://www.etsii.urjc.es/investigacion/archivos/BoletinETSII-2010-001-JITICE-2010.pdf"
+
+- year: 2008
+  type: article
+  title: "FAVS, una herramienta para la creación y gestión de planetas de blogs docentes"
+  where: "J. Moreno, G. Robles, J. González Barahona. Conferencia sobre Software Libre en Educación Superior"
+  link: "http://aulavirtual.uv.es/dotlrn/clubs/openacslrnconference/file-storage/view/public/CONTENIDO_CONFERENCIAS.pdf"
